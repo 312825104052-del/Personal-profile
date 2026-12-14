@@ -1,0 +1,11 @@
+function PostCard({ post }) {
+  return (
+    <div className="card">
+      <h2>{post.title}</h2>
+      <h4>{post.category}</h4>
+      <p>{post.description}</p>
+    </div>
+  );
+}
+
+export default PostCard;

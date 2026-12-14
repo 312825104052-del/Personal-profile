@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+  margin: 0;
+}
+
+.App {
+  text-align: center;
+  padding: 30px;
+}
+
+header {
+  background-color: #4da6ff;
+  color: white;
+  padding: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+}
+
+footer {
+  margin-top: 30px;
+  color: gray;
+}

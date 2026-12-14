@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Learning React",
+    "category": "Technology",
+    "description": "React is a JavaScript library used to build user interfaces."
+  },
+  {
+    "id": 2,
+    "title": "Healthy Living",
+    "category": "Health",
+    "description": "Eat healthy food and exercise regularly for a better life."
+  },
+  {
+    "id": 3,
+    "title": "Travel Guide",
+    "category": "Travel",
+    "description": "Plan your trips carefully and enjoy every destination."
+  }
+]
